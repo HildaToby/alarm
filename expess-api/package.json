@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "crypto-js": "^4.2.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "fbx2gltf": "^0.9.7-p1",
+    "http-proxy": "^1.18.1",
+    "multer": "^2.0.1",
+    "node-rtsp-stream": "^0.0.9",
+    "ws": "^8.20.0"
+  }
+}
